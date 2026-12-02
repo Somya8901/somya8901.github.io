@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.somya8901.madrasahisab",
+    "sha256_cert_fingerprints": ["7B:44:85:07:6F:39:24:76:93:23:63:14:9B:60:3B:55:2B:D7:21:47:83:0C:F5:25:15:D3:86:D3:6F:E8:6E:E1"]
+  }
+}]
